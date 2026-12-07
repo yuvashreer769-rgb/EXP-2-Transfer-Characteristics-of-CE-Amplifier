@@ -22,10 +22,12 @@ ii) Set IB and vary VCE in regular intervals of steps and note down the correspo
 iii) Plot the graph: VCE vs IC for a constant IB.
 
 circuit diagram:
+<img width="1107" height="265" alt="ed 2" src="https://github.com/user-attachments/assets/018501dc-a957-4f74-b61d-1950388601c8" />
 
 
 simulation result:
 
+<img width="1112" height="331" alt="WhatsApp Image 2026-12-03 at 15 31 25 (1)" src="https://github.com/user-attachments/assets/e49534d6-21d7-431c-998c-9243b6086920" />
 
 
 Result:
